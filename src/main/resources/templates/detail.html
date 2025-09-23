@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dettagli</title>
+</head>
+
+<body>
+    <div class="container mt-4">
+        <h1 th:text="${pizza.name}"></h1>
+        <img th:src="${pizza.photo}" class="img-fluid mb-3" alt="Foto pizza">
+        <p th:text="${pizza.description}"></p>
+        <p>
+            <strong>Prezzo:</strong> <span
+                th:text="${#numbers.formatDecimal(pizza.price, 1, 'POINT', 2, 'COMMA')} + ' €'"></span>
+        </p>
+        <a href="/" class="btn btn-secondary">Torna all'elenco</a>
+    </div>
+
+</body>
+
+</html>
